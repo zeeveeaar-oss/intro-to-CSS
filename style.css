@@ -1,0 +1,27 @@
+/* This is a comment in CSS */
+h3 {
+    color:azure;
+}
+
+/* Element selector */
+h4 {
+    color:blueviolet;
+}
+
+/* Class selector */
+.myclass {
+    color:aquamarine;
+}
+
+/* ID selector */
+#myid {
+    color:darkgoldenrod;
+}
+
+/* Group selector */
+p,
+h6 {
+    color:crimson;
+}
+
+
